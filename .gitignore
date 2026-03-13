@@ -1,0 +1,20 @@
+# Sensitive files
+.env
+.env.local
+*.env
+
+# Claude local settings
+.claude/settings.local.json
+
+# MCP config (contains local paths)
+.mcp.json
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+.tmp/
